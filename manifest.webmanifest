@@ -1,0 +1,19 @@
+{
+  "name": "Unfcked App Brasil",
+  "short_name": "Unfcked App",
+  "description": "Agenda 2027 editável do Unfcked App.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#5B1238",
+  "theme_color": "#8F4050",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
