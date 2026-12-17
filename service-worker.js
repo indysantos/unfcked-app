@@ -1,4 +1,4 @@
-const CACHE = 'unfcked-app-brasil-v3';
+const CACHE = 'unfcked-app-brasil-v4';
 const CORE = ['./', './index.html', './supabase.js', './manifest.webmanifest', './icon.svg'];
 
 self.addEventListener('install', event => {
