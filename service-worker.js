@@ -1,5 +1,5 @@
-const CACHE = 'unfcked-app-brasil-v5';
-const CORE = ['./', './index.html', './supabase.js', './manifest.webmanifest', './icon.svg'];
+const CACHE = 'unfcked-app-brasil-v6';
+const CORE = ['./', './index.html', './supabase.js', './manifest.webmanifest', './icon.svg', './icon.png'];
 
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(CORE)));
